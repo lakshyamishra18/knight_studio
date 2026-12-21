@@ -1,0 +1,393 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+.top-btn {
+  width: 40px;
+  height: 40px;
+  background: #7cc576;
+  border-radius: 4px;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  z-index: 15;
+  margin: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  cursor: pointer;
+}
+.banner {
+  width: 100%;
+  height: 100vh;
+  background: url('/img/hero-bg.png');
+  background-size: cover;
+  background-color: #151515;
+}
+.banner-box {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 0 15px;
+}
+.banner h1 {
+  margin: 20px 0;
+  font-size: 42px;
+  color: white;
+}
+.banner h2 {
+  color: #aeaeae;
+  margin-bottom: 30px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+.start-btn {
+  text-transform: uppercase;
+  font-size: 16px;
+  padding: 14px 30px;
+  border-radius: 3px;
+  color: white;
+  background: #7cc576;
+}
+.start-btn:hover {
+  background: white;
+  color: #7cc576;
+}
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  padding: 20px;
+  background: white;
+  align-items: center;
+  justify-content: space-around;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+.logo img {
+  height: 40px;
+}
+.links li {
+  display: inline;
+}
+.links li a {
+  font-size: 15px;
+  padding: 8px 12px;
+  color: #151515;
+  text-transform: uppercase;
+}
+.links li a:hover,
+.on {
+  color: #7cc576;
+}
+.drop {
+  position: relative;
+}
+.arrow {
+  width: 12px;
+  margin-left: 4px;
+}
+.sub-arrow {
+  font-weight: bold;
+  position: absolute;
+  right: 10px;
+}
+.drop-list {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  left: 8px;
+  top: 30px;
+  width: 200px;
+  line-height: 35px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.deep {
+  position: relative;
+}
+.deep-list {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  right: -200px;
+  top: 0;
+  width: 200px;
+  line-height: 35px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.bar-icon {
+  font-size: 25px;
+  display: none;
+  cursor: pointer;
+}
+.links-open {
+  line-height: 38px;
+  position: absolute;
+  top: 80px;
+  left: 0;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 10px;
+}
+.heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 50px;
+  text-align: center;
+}
+.heading h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #151515;
+}
+.heading p {
+  font-size: 16px;
+  color: #aeaeae;
+}
+.about-row {
+  display: flex;
+  gap: 30px;
+  padding: 40px 60px;
+  align-items: center;
+}
+.about-row .left,
+.about-row .right {
+  flex: 1;
+}
+.about-row .left img {
+  width: 100%;
+  padding: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.about-row .right h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+.para {
+  color: #555555;
+  margin: 15px 0;
+}
+.about-row ul li {
+  padding-bottom: 10px;
+  line-height: 1.6;
+}
+.about-row ul li i {
+  font-size: 16px;
+  padding-right: 10px;
+  color: #d51d1d;
+}
+.srv-row {
+  display: flex;
+  gap: 30px;
+  padding: 40px 60px;
+  align-items: center;
+}
+.srv-row .left,
+.srv-row .right {
+  flex: 1;
+}
+.srv-row .right img {
+  width: 100%;
+}
+.item-box {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+  align-items: flex-start;
+}
+.srv-sec .ic i {
+  font-size: 32px;
+  color: brown;
+}
+.txt h4 {
+  color: #555555;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+.txt p {
+  font-size: 15px;
+  color: #959595;
+}
+.team-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 60px;
+  flex-wrap: wrap;
+}
+.member {
+  width: 300px;
+  padding: 10px;
+}
+.member img {
+  width: 100%;
+}
+.member h4 {
+  font-weight: bold;
+  margin: 15px 0 5px 0;
+  font-size: 18px;
+}
+.member span {
+  display: block;
+  font-size: 13px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  color: #7cc576;
+}
+.member p {
+  font-size: 14px;
+  line-height: 24px;
+  color: #888888;
+}
+.contact-sec {
+  background: whitesmoke;
+  padding: 40px;
+}
+.contact-row {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+.info-box {
+  flex: 1;
+  background: white;
+  padding: 30px;
+}
+.info-box .ic i {
+  font-size: 18px;
+  color: #7cc576;
+  width: 44px;
+  height: 44px;
+  background: #eaf6e9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.form-box {
+  flex: 2;
+  background: white;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.two-col {
+  display: flex;
+  gap: 15px;
+}
+.two-col input {
+  flex: 1;
+}
+.form-box input,
+.form-box textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  width: 100%;
+}
+.form-box button {
+  background: #7cc576;
+  border: none;
+  padding: 10px 24px;
+  color: white;
+  border-radius: 4px;
+  align-self: center;
+  cursor: pointer;
+}
+.foot-text {
+  font-size: 15px;
+  color: white;
+  width: 50%;
+  margin-bottom: 20px;
+}
+.sub-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+.sub-box input {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  width: 250px;
+}
+.sub-box button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 25px;
+  background: #7cc576;
+  color: white;
+  margin-left: -30px;
+  cursor: pointer;
+}
+.social {
+  display: flex;
+  margin-bottom: 30px;
+}
+.social a {
+  font-size: 15px;
+  color: white;
+  padding: 10px 14px;
+  background: #7cc576;
+  margin: 4px;
+  border-radius: 50%;
+}
+.copy {
+  color: white;
+}
+.by {
+  font-size: 13px;
+  padding-top: 5px;
+}
+.by span {
+  color: #7cc576;
+}
+@media screen and (max-width: 900px) {
+  .navbar {
+    justify-content: space-between;
+    padding: 20px 40px;
+  }
+  .links {
+    display: none;
+  }
+  .links.links-open {
+    display: flex;
+  }
+  .bar-icon {
+    display: block;
+  }
+}
+@media screen and (max-width: 768px) {
+  .banner h1 {
+    font-size: 30px;
+  }
+  .about-row,
+  .srv-row,
+  .contact-row,
+  .two-col {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .contact-sec {
+    padding: 20px;
+  }
+  .foot-text {
+    width: 90%;
+  }
+}
